@@ -1,0 +1,116 @@
+{
+  "timestamp": "2026-11-30T14:21:02.702671+00:00",
+  "total_queries": 35,
+  "hits": 25,
+  "accuracy": 71.43,
+  "p50_latency": 2143.3,
+  "p95_latency": 3173.8,
+  "estimated_cost": 0.0532,
+  "failures": [
+    {
+      "query": "where is the owner entity defined",
+      "expectedFile": [
+        "Owner.java"
+      ],
+      "expectedMethod": null,
+      "negative": false,
+      "reason": "not_found"
+    },
+    {
+      "query": "where is the pet entity defined",
+      "expectedFile": [
+        "Pet.java"
+      ],
+      "expectedMethod": null,
+      "negative": false,
+      "reason": "not_found"
+    },
+    {
+      "query": "where is the vet entity defined",
+      "expectedFile": [
+        "Vet.java"
+      ],
+      "expectedMethod": null,
+      "negative": false,
+      "reason": "not_found"
+    },
+    {
+      "query": "where is the visit entity defined",
+      "expectedFile": [
+        "Visit.java"
+      ],
+      "expectedMethod": null,
+      "negative": false,
+      "reason": "not_found"
+    },
+    {
+      "query": "where are pet types defined",
+      "expectedFile": [
+        "PetType.java"
+      ],
+      "expectedMethod": null,
+      "negative": false,
+      "reason": "not_found"
+    },
+    {
+      "query": "how does a request to add a pet flow from the REST controller to the database",
+      "expectedFile": [
+        "OwnerRestControllerV1.java",
+        "PetRepository.java",
+        "JpaPetRepositoryImpl.java",
+        "JdbcPetRepositoryImpl.java"
+      ],
+      "expectedMethod": null,
+      "negative": false,
+      "reason": "wrong_answer"
+    },
+    {
+      "query": "how does creating a visit for a pet flow through the service layer",
+      "expectedFile": [
+        "VisitRestControllerV1.java",
+        "ClinicServiceImpl.java"
+      ],
+      "expectedMethod": [
+        "addVisit"
+      ],
+      "negative": false,
+      "reason": "wrong_answer"
+    },
+    {
+      "query": "How does the system find a customer's medical history for their animal?",
+      "expectedFile": [
+        "JdbcOwnerRepositoryImpl.java"
+      ],
+      "expectedMethod": [
+        "findByLastName",
+        "loadOwnersPetsAndVisits"
+      ],
+      "negative": false,
+      "reason": "wrong_answer"
+    },
+    {
+      "query": "where is the database access code for pet owners",
+      "expectedFile": [
+        "JdbcOwnerRepositoryImpl.java",
+        "JpaOwnerRepositoryImpl.java"
+      ],
+      "expectedMethod": [
+        "findByLastName"
+      ],
+      "negative": false,
+      "reason": "not_found"
+    },
+    {
+      "query": "how are owners handled by the REST API",
+      "expectedFile": [
+        "OwnerRestControllerV1.java"
+      ],
+      "expectedMethod": [
+        "listOwners"
+      ],
+      "negative": false,
+      "reason": "not_found"
+    }
+  ],
+  "in_scope_accuracy": 83.33
+}
